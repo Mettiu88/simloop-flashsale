@@ -1,0 +1,26 @@
+{
+  "name": "simloop-flashsale",
+  "version": "1.0.0",
+  "description": "Flash-sale checkout simulation built with simloop: how many concurrent payment-gateway slots keep wait time and abandonment under control during a traffic spike?",
+  "type": "module",
+  "main": "dist/experiment.js",
+  "scripts": {
+    "build": "tsc",
+    "simulate": "npm run build && node dist/experiment.js"
+  },
+  "keywords": [
+    "simulation",
+    "discrete-event",
+    "simloop",
+    "queueing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "simloop": "^0.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.9.3"
+  }
+}

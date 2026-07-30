@@ -1,0 +1,6 @@
+node_modules/
+dist/
+
+# Local-only chart tooling: not part of the published example.
+/src/chart.ts
+/output/*.html
